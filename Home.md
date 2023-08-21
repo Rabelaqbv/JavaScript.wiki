@@ -5,7 +5,7 @@ primeiro crie um arquivo Java script e insira o seguinte código:
 
 //seleciona o botão pelo id
 
-`<p id="demo">...</p>´
+<p id="demo">...</p>
 
 //adicione um evento de clique no botão
 
